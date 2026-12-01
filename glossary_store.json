@@ -1,0 +1,21 @@
+{
+  "terms": {
+    "bnpl": {
+      "key": "bnpl",
+      "term": "BNPL (Buy Now, Pay Later)",
+      "definition": "Hình thức tín dụng tiêu dùng trả sau chia kỳ hạn ngắn tại điểm bán hoặc trực tuyến.",
+      "status": "AUTO_DRAFT",
+      "source_topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.915115"
+    },
+    "sem": {
+      "key": "sem",
+      "term": "SEM (Structural Equation Modeling)",
+      "definition": "Mô hình phương trình cấu trúc (PLS-SEM / CB-SEM) kiểm định đồng thời đo lường và quan hệ nhân quả.",
+      "status": "AUTO_DRAFT",
+      "source_topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.915133"
+    }
+  },
+  "updated_at": "2026-12-01T03:24:49.915136"
+}

@@ -1,0 +1,24 @@
+{
+  "contradictions": [
+    {
+      "contradiction_id": "CTR_7931dcf1",
+      "axis": "Động lực tăng trưởng / chấp nhận (Chính đề) vs. Rủi ro / rào cản hệ thống (Phản đề)",
+      "pro_count": 8,
+      "con_count": 5,
+      "pro_evidence_weight": 24.0,
+      "con_evidence_weight": 15.0,
+      "pro_examples": [
+        "Buy Now, Pay Later: Impact of Installment Payments on Customer Purchases",
+        "The effects of buy now, pay later (BNPL) on customers’ online purchase behavior"
+      ],
+      "con_examples": [
+        "How mindfulness reduces BNPL usage and how that relates to overall well-being",
+        "Buy Now, Pay Later (BNPL)...On Your Credit Card"
+      ],
+      "weighted_verdict": "Bằng chứng ủng hộ (Chính đề) chiếm ưu thế theo trọng số Tier 1",
+      "topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.921330"
+    }
+  ],
+  "updated_at": "2026-12-01T03:24:49.921353"
+}

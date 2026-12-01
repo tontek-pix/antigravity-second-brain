@@ -1,0 +1,14 @@
+{
+  "adrs": [
+    {
+      "number": 1,
+      "adr_key": "scope_bnpl",
+      "title": "Phạm vi phân tích & ngưỡng bằng chứng cho 'BNPL'",
+      "status": "AUTO_DRAFT",
+      "filename": "ADR-001-scope_bnpl.md",
+      "path": "/Users/edwar.d/Documents/antigravity/library/second_brain/adrs/ADR-001-scope_bnpl.md",
+      "updated_at": "2026-12-01T03:24:49.920045"
+    }
+  ],
+  "updated_at": "2026-12-01T03:24:49.920068"
+}

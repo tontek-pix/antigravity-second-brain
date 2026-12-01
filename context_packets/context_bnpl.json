@@ -1,0 +1,131 @@
+{
+  "schema": "second_brain_context_packet_v1",
+  "topic": "BNPL",
+  "generated_at": "2026-12-01T03:24:59.911706",
+  "active_facts": [
+    {
+      "id": "FACT_4f0d6b08",
+      "tier": "FACT",
+      "claim_key": "buy_now_pay_later_impact_of_installment_payments",
+      "topic": "BNPL",
+      "statement": "Buy Now, Pay Later: Impact of Installment Payments on Customer Purchases (2025) — [Hoa Kỳ (US) — Nhà bán lẻ lớn & Thực nghiệm trực tuyến đăng ký trước] Study 1: DiD ghép cặp N = 25,000 adopters vs. 25,000 non-adopters (từ 200,000 khách); Study 2–4: 3 thực nghiệm",
+      "title": "Buy Now, Pay Later: Impact of Installment Payments on Customer Purchases",
+      "year": 2025,
+      "source_doi": "10.1177/00222429241282414",
+      "source_url": "https://doi.org/10.1177/00222429241282414",
+      "evidence_tier": 1,
+      "evidence_weight": 3.0,
+      "status": "ACTIVE",
+      "ingested_at": "2026-12-01T03:24:49.913733"
+    },
+    {
+      "id": "FACT_f6901576",
+      "tier": "FACT",
+      "claim_key": "how_mindfulness_reduces_bnpl_usage_and_how_that_",
+      "topic": "BNPL",
+      "statement": "How mindfulness reduces BNPL usage and how that relates to overall well-being (2023) — [Úc (Australia) — Mẫu đại diện người tiêu dùng BNPL] Khảo sát N = 275 người tiêu dùng Úc (mẫu tương đối đại diện), phân tích PLS-SEM. Chánh niệm giảm mức sử dụng BNPL thông qua tăn",
+      "title": "How mindfulness reduces BNPL usage and how that relates to overall well-being",
+      "year": 2023,
+      "source_doi": "10.1108/ejm-11-2021-0923",
+      "source_url": "https://doi.org/10.1108/ejm-11-2021-0923",
+      "evidence_tier": 1,
+      "evidence_weight": 3.0,
+      "status": "ACTIVE",
+      "ingested_at": "2026-12-01T03:24:49.913767"
+    }
+  ],
+  "active_syntheses": [
+    {
+      "id": "SYN_c67b7416",
+      "tier": "SYNTHESIS",
+      "topic": "BNPL",
+      "statement": "Tổng hợp từ 15 nguồn FACT đã xác thực (2023–2026) cho chủ đề 'BNPL': cần xét đồng thời yếu tố thúc đẩy hành vi và biến rủi ro/thể chế.",
+      "supporting_fact_ids": [
+        "FACT_4f0d6b08",
+        "FACT_f6901576",
+        "FACT_3160a79c"
+      ],
+      "supporting_fact_count": 15,
+      "ingested_at": "2026-12-01T03:24:49.913905"
+    },
+    {
+      "id": "SYN_993ff73e",
+      "tier": "SYNTHESIS",
+      "topic": "BNPL",
+      "statement": "Phân xử mâu thuẫn bằng Hierarchy of Evidence: Bằng chứng ủng hộ (Chính đề) chiếm ưu thế theo trọng số Tier 1 (trọng số Chính đề=24.0 vs Phản đề=15.0).",
+      "supporting_fact_ids": [
+        "FACT_4f0d6b08",
+        "FACT_f6901576"
+      ],
+      "supporting_fact_count": 2,
+      "ingested_at": "2026-12-01T03:24:49.913909"
+    }
+  ],
+  "contradictions": [
+    {
+      "contradiction_id": "CTR_7931dcf1",
+      "axis": "Động lực tăng trưởng / chấp nhận (Chính đề) vs. Rủi ro / rào cản hệ thống (Phản đề)",
+      "pro_count": 8,
+      "con_count": 5,
+      "pro_evidence_weight": 24.0,
+      "con_evidence_weight": 15.0,
+      "pro_examples": [
+        "Buy Now, Pay Later: Impact of Installment Payments on Customer Purchases",
+        "The effects of buy now, pay later (BNPL) on customers’ online purchase behavior"
+      ],
+      "con_examples": [
+        "How mindfulness reduces BNPL usage and how that relates to overall well-being",
+        "Buy Now, Pay Later (BNPL)...On Your Credit Card"
+      ],
+      "weighted_verdict": "Bằng chứng ủng hộ (Chính đề) chiếm ưu thế theo trọng số Tier 1",
+      "topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.921330"
+    }
+  ],
+  "glossary_terms": [
+    {
+      "key": "bnpl",
+      "term": "BNPL (Buy Now, Pay Later)",
+      "definition": "Hình thức tín dụng tiêu dùng trả sau chia kỳ hạn ngắn tại điểm bán hoặc trực tuyến.",
+      "status": "AUTO_DRAFT",
+      "source_topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.915115"
+    },
+    {
+      "key": "sem",
+      "term": "SEM (Structural Equation Modeling)",
+      "definition": "Mô hình phương trình cấu trúc (PLS-SEM / CB-SEM) kiểm định đồng thời đo lường và quan hệ nhân quả.",
+      "status": "AUTO_DRAFT",
+      "source_topic": "BNPL",
+      "updated_at": "2026-12-01T03:24:49.915133"
+    }
+  ],
+  "research_graph_pointers": [
+    {
+      "id": "paper:10_1108_ejm_11_2021_0923",
+      "type": "paper",
+      "label": "How mindfulness reduces BNPL usage and how that relates to overall well-being",
+      "meta": {
+        "year": 2023,
+        "doi": "10.1108/ejm-11-2021-0923",
+        "url": "https://doi.org/10.1108/ejm-11-2021-0923",
+        "tier": "Tier 1 – Premier ⭐⭐⭐",
+        "score": 96.5
+      }
+    },
+    {
+      "id": "paper:10_1016_j_jbef_2023_100788",
+      "type": "paper",
+      "label": "Buy Now, Pay Later (BNPL)...On Your Credit Card",
+      "meta": {
+        "year": 2023,
+        "doi": "10.1016/j.jbef.2023.100788",
+        "url": "https://doi.org/10.1016/j.jbef.2023.100788",
+        "tier": "Tier 1 – Premier ⭐⭐⭐",
+        "score": 96.0
+      }
+    }
+  ],
+  "superseded_facts_excluded": 0,
+  "packet_path": "/Users/edwar.d/Documents/antigravity/library/second_brain/context_packets/context_bnpl.json"
+}
